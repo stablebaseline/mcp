@@ -38,7 +38,7 @@ It should return the user's organisations. If it returns 401, auth isn't set up:
 
 ## Tool catalogue
 
-233 MCP tools across 22 categories, including databases (tables, views, forms and dashboards) and the organisation's agents. Live catalogue at https://stablebaseline.io/docs/mcp/tools. Call `searchTools` from the connected client to fetch input schemas at runtime.
+238 MCP tools across 22 categories, including databases (tables, views, forms and dashboards) and the organisation's agents. Live catalogue at https://stablebaseline.io/docs/mcp/tools. Call `searchTools` from the connected client to fetch input schemas at runtime.
 
 ## Reference docs
 
